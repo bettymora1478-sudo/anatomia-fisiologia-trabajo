@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anatomía y Fisiología del Trabajo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="topbar">
+  <section class="brand">
+    <div class="brand-icon">📖</div>
+    <div>
+      <h1 id="appTitle">Anatomía y Fisiología del Trabajo</h1>
+      <p id="appSubtitle">Aprende jugando</p>
+    </div>
+  </section>
+
+  <section class="authors">
+    <b id="madeBy">Elaborado por:</b>
+    <span>Betty Mora</span>
+    <span>Arelis Correa</span>
+    <span>Leidy Wiles</span>
+  </section>
+
+  <section class="language">
+    <button id="btnEs" class="active" onclick="setLanguage('es')">Español</button>
+    <button id="btnEn" onclick="setLanguage('en')">English</button>
+  </section>
+
+  <section class="game-mode">🎮 <b id="gameMode">MODO JUEGO</b> <span>ON</span></section>
+
+  <section class="progress">
+    🏃 <b id="progressText">Partes exploradas: 0 / 4</b>
+    <div class="bar"><i id="barFill"></i></div> 🏆
+  </section>
+</header>
+
+<div class="layout">
+  <aside class="sidebar">
+    <h2 id="systemsTitle">SISTEMAS</h2>
+    <button class="system-card active" id="btnBone" onclick="setSystem('bone')"><span>💀</span><b id="boneSystemText">Sistema Óseo</b></button>
+    <button class="system-card" id="btnMuscle" onclick="setSystem('muscle')"><span>🧍</span><b id="muscleSystemText">Sistema Muscular</b></button>
+
+    <div class="instructions">
+      <h2 id="howTitle">CÓMO JUGAR</h2>
+      <div class="step"><strong>1</strong><p id="step1">Selecciona un sistema.</p></div>
+      <div class="step"><strong>2</strong><p id="step2">Elige vista frontal o posterior.</p></div>
+      <div class="step"><strong>3</strong><p id="step3">Lee la información general del sistema.</p></div>
+    </div>
+
+    <div class="score-card">
+      <div class="target">🎯</div>
+      <h3 id="progressTitle">TU PROGRESO</h3>
+      <p><strong id="scoreNumber">0</strong> / 4</p>
+      <small id="exploredSmall">vistas exploradas</small>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <section class="viewer">
+      <h2 id="systemTitle">SISTEMA ÓSEO</h2>
+      <div class="image-stage">
+        <article class="body-card active-view" id="frontCard" onclick="selectView('front')">
+          <img id="frontImage" src="assets/sistema oseo/completo_oseo_ 1.png" alt="Vista frontal" />
+          <button id="frontLabel">Vista anterior</button>
+        </article>
+        <article class="body-card" id="backCard" onclick="selectView('back')">
+          <img id="backImage" src="assets/sistema oseo/completo_oseo_ 2.png" alt="Vista posterior" />
+          <button id="backLabel">Vista posterior</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="bottom-panel">
+      <h3 id="bottomTitle">VISTAS PRINCIPALES</h3>
+      <div class="view-buttons">
+        <button class="view-option active" id="frontOption" onclick="selectView('front')"><span>⬆️</span><b id="frontOptionText">Vista anterior</b></button>
+        <button class="view-option" id="backOption" onclick="selectView('back')"><span>⬇️</span><b id="backOptionText">Vista posterior</b></button>
+      </div>
+    </section>
+  </main>
+
+  <aside class="info-panel">
+    <button class="close">×</button>
+    <h2 id="infoTitle">Sistema Óseo</h2>
+    <h3 id="infoSubtitle">Skeletal System</h3>
+
+    <div class="meta">
+      <p><b id="subjectLabel">Asignatura:</b> Anatomía y Fisiología del Trabajo</p>
+      <p><b id="currentSystemLabel">Sistema:</b> <span id="currentSystem">Óseo</span></p>
+      <p><b id="currentViewLabel">Vista:</b> <span id="currentView">Anterior</span></p>
+    </div>
+
+    <div class="info-card green"><div>⚙</div><article><h4 id="functionTitle">Función principal</h4><p id="functionText"></p></article></div>
+    <div class="info-card blue"><div>📍</div><article><h4 id="locationTitle">Ubicación</h4><p id="locationText"></p></article></div>
+    <div class="info-card purple"><div>💼</div><article><h4 id="workTitle">Relación con el ámbito laboral</h4><p id="workText"></p></article></div>
+    <div class="info-card orange"><div>⚠️</div><article><h4 id="injuryTitle">Posibles alteraciones o lesiones</h4><p id="injuryText"></p></article></div>
+  </aside>
+</div>
+
+<footer>
+  <span id="footerSubject">Asignatura: Anatomía y Fisiología del Trabajo</span>
+  <span>|</span>
+  <span id="footerAuthors">Elaborado por: Betty Mora, Arelis Correa y Leidy Wiles</span>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
